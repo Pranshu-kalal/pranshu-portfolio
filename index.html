@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Pranshu Kalal, Computer Engineering student from Ahmedabad building with AI/ML, Python, web and app development.">
+<meta property="og:title" content="Pranshu Kalal | Developer Portfolio">
+<meta property="og:description" content="AI/ML, Python, web and app development projects by Pranshu Kalal.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305060a'/%3E%3Ctext x='32' y='44' font-size='36' font-family='Arial' font-weight='800' text-anchor='middle' fill='%2336e2ff'%3EP%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#05060a">
+<title>Pranshu Kalal | Developer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+
+<!-- Preloader -->
+<div class="loader" id="loader">
+  <div class="loader-count"><span id="loaderNum">0</span><small>%</small></div>
+  <div class="loader-bar"><i id="loaderBar"></i></div>
+  <p class="mono">LOADING EXPERIENCE</p>
+</div>
+
+<div class="cursor-dot" id="cDot"></div>
+<div class="cursor-ring" id="cRing"></div>
+<div class="progress" id="progress"></div>
+<div class="hud mono" id="hud" aria-hidden="true"></div>
+
+<header class="header">
+  <a class="logo" href="#home">PRANSHU<span>.</span>KALAL</a>
+  <nav class="nav" id="nav">
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#skills">Skills</a>
+    <a class="pill magnetic" href="#contact">Contact</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Menu"><i></i><i></i></button>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+     <div class="hero-copy">
+      <p class="eyebrow mono" data-reveal><b class="dot"></b> AVAILABLE FOR OPPORTUNITIES · AHMEDABAD, INDIA</p>
+      <h1 class="hero-title">
+        <span class="line" data-split>PRANSHU</span>
+        <span class="line outline" data-split>KALAL</span>
+      </h1>
+      <div class="hero-foot">
+        <p data-reveal>Computer Engineering student building with AI &amp; ML, Python, web and app development.</p>
+        <div class="hero-cta" data-reveal>
+          <a class="btn magnetic" href="#work"><span>View my work</span><i>↘</i></a>
+          <a class="link" href="#about">About me ↓</a>
+        </div>
+      </div>
+     </div>
+     <div class="hero-visual" id="heroVisual">
+      <div class="halo"></div>
+      <div class="tilt-wrap" id="tiltWrap">
+        <div class="photo-card">
+          <img src="avatar.jpg" alt="Pranshu Kalal" width="900" height="1122" fetchpriority="high">
+        </div>
+        <span class="chip c1" style="--dc:#3ddc84">Python</span>
+        <span class="chip c2" style="--dc:#7c5cff">AI / ML</span>
+        <span class="chip c3" style="--dc:#36e2ff">Web Dev</span>
+        <span class="chip c4" style="--dc:#ffb86b">App Dev</span>
+        <span class="sticker">OPEN TO WORK</span>
+        <div class="badge" aria-hidden="true">
+          <svg viewBox="0 0 120 120" class="spin">
+            <defs><path id="circ" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs>
+            <text font-family="JetBrains Mono, monospace" font-size="10.5" letter-spacing="3.1" fill="#f1f2f6"><textPath href="#circ">PRANSHU KALAL • PORTFOLIO 2026 • </textPath></text>
+          </svg>
+          <b>✦</b>
+        </div>
+      </div>
+     </div>
+    </div>
+    <div class="scroll-hint mono">SCROLL <i></i></div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>PYTHON</span><span>✦</span><span>AI / ML</span><span>✦</span><span>WEB DEVELOPMENT</span><span>✦</span><span>APP DEVELOPMENT</span><span>✦</span><span>THREE.JS</span><span>✦</span><span>GSAP</span><span>✦</span>
+      <span>PYTHON</span><span>✦</span><span>AI / ML</span><span>✦</span><span>WEB DEVELOPMENT</span><span>✦</span><span>APP DEVELOPMENT</span><span>✦</span><span>THREE.JS</span><span>✦</span><span>GSAP</span><span>✦</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <p class="label mono" data-reveal>( 01 ) ABOUT</p>
+    <p class="about-text" id="aboutText">I'm Pranshu, a Diploma student in Computer Engineering at Government Polytechnic Ahmedabad. I build with AI and ML, Python, web development and app development, and I learn by turning ideas into real projects.</p>
+    <div class="stats">
+      <div data-reveal><strong><span data-count="5">0</span></strong><small class="mono">PROJECTS</small></div>
+      <div data-reveal><strong><span data-count="3">0</span>+</strong><small class="mono">YEARS EXPERIENCE</small></div>
+      <div data-reveal><strong><span data-count="2027">0</span></strong><small class="mono">DIPLOMA YEAR</small></div>
+    </div>
+  </section>
+
+  <!-- LAB: 3D laptop lives here -->
+  <section class="lab" id="lab">
+    <p class="label mono" data-reveal>( 02 ) THE LAB</p>
+    <h2 class="h2" data-reveal>Code that<br><span class="dim">actually ships.</span></h2>
+    <p class="lab-copy" data-reveal>From Python scripts and ML models to responsive websites and Android app concepts, I build, test and improve in small steps.</p>
+    <ul class="lab-list mono" data-reveal><li>PYTHON</li><li>AI / ML</li><li>WEB</li><li>APPS</li></ul>
+  </section>
+
+  <!-- WORK: pinned horizontal scroll -->
+  <section class="work" id="work">
+    <div class="work-head">
+      <p class="label mono">( 03 ) SELECTED WORK</p>
+      <h2 class="h2">My 5 projects<span class="dim"> so far.</span></h2>
+      <div class="work-bar"><i id="workBar"></i></div>
+    </div>
+    <div class="track" id="track">
+            <article class="card" data-tilt>
+        <div class="card-visual v1"><span class="mono">01</span><svg viewBox="0 0 240 180" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><rect x="30" y="80" width="180" height="82" rx="10" fill="#fff" fill-opacity=".14"/>
+<g transform="rotate(-9 30 78)"><rect x="30" y="50" width="180" height="28" rx="6" fill="#fff" fill-opacity=".28"/><path d="M62 50l-14 28M98 50l-14 28M134 50l-14 28M170 50l-14 28"/></g>
+<path d="M106 106v38l32-19z" fill="#fff" stroke="none"/><rect x="48" y="146" width="40" height="6" rx="3" fill="#fff" fill-opacity=".5" stroke="none"/></g></svg></div>
+        <div class="card-info"><h3>CineMatch</h3><p>A movie recommendation project using TF-IDF text processing and cosine similarity.</p><div class="tags"><span>Python</span><span>TF-IDF</span><span>Cosine Similarity</span></div></div>
+      </article>
+      <article class="card" data-tilt>
+        <div class="card-visual v2"><span class="mono">02</span><svg viewBox="0 0 240 180" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><path d="M120 20l68 26v50c0 36-30 60-68 72-38-12-68-36-68-72V46z" fill="#fff" fill-opacity=".14"/>
+<path d="M88 98l22 22 42-48" stroke-width="5"/><circle cx="120" cy="96" r="84" stroke-dasharray="3 9" stroke-opacity=".5"/>
+<path d="M30 160q30-8 50-30t50-60 80-44" stroke="#c8ff4d" stroke-opacity=".8"/></g></svg></div>
+        <div class="card-info"><h3>Credit Card Fraud Detection</h3><p>A classification project using Logistic Regression, evaluated with ROC curve and confusion matrix.</p><div class="tags"><span>Python</span><span>Logistic Regression</span><span>ML</span></div></div>
+      </article>
+      <article class="card" data-tilt>
+        <div class="card-visual v3"><span class="mono">03</span><svg viewBox="0 0 240 180" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><rect x="78" y="10" width="84" height="160" rx="16" fill="#fff" fill-opacity=".12"/><path d="M108 20h24" />
+<circle cx="104" cy="64" r="15" fill="#ff5a5a" stroke="none"/><path d="M104 49c-5-6-3-10 2-12 1 6 5 7 9 8-4 3-8 4-11 4z" fill="#5fd37a" stroke="none"/>
+<ellipse cx="140" cy="68" rx="14" ry="11" fill="#c9a06a" stroke="none" transform="rotate(-20 140 68)"/>
+<path d="M104 104h32l-16 44z" fill="#ff9a3c" stroke="none"/><path d="M120 104l-6-12M120 104l0-14M120 104l6-12" stroke="#5fd37a"/>
+<rect x="96" y="150" width="48" height="10" rx="5" fill="#8dff7a" fill-opacity=".8" stroke="none"/></g></svg></div>
+        <div class="card-info"><h3>Laxmi Vegetables</h3><p>An Android app concept for vegetable availability and prices, backed by a Google Sheets stock workflow.</p><div class="tags"><span>Android</span><span>Google Sheets</span><span>Apps Script</span></div></div>
+      </article>
+      <article class="card" data-tilt>
+        <div class="card-visual v4"><span class="mono">04</span><svg viewBox="0 0 240 180" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><rect x="42" y="14" width="156" height="152" rx="8" fill="#fff" fill-opacity=".14"/>
+<path d="M58 40h124" stroke-width="5"/><path d="M58 52h124" stroke-opacity=".5"/>
+<rect x="58" y="64" width="62" height="44" rx="4" fill="#fff" fill-opacity=".22"/><path d="M62 104l18-22 14 14 10-8 12 16" />
+<path d="M130 68h52M130 80h52M130 92h40M58 122h124M58 134h124M58 146h90" stroke-opacity=".7"/></g></svg></div>
+        <div class="card-info"><h3>Laxmi Newspaper Services</h3><p>Official website for newspaper delivery and distribution in Naroda, Ahmedabad.</p><div class="tags"><span>TypeScript</span><span>Web</span></div></div>
+      </article>
+      <article class="card" data-tilt>
+        <div class="card-visual v5"><span class="mono">05</span><svg viewBox="0 0 240 180" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><rect x="26" y="24" width="188" height="132" rx="10" fill="#fff" fill-opacity=".12"/><path d="M26 50h188"/>
+<circle cx="42" cy="37" r="4" fill="#fff" stroke="none"/><circle cx="56" cy="37" r="4" fill="#fff" fill-opacity=".6" stroke="none"/><circle cx="70" cy="37" r="4" fill="#fff" fill-opacity=".3" stroke="none"/>
+<path d="M120 70l34 18-34 18-34-18z" fill="#fff" fill-opacity=".35"/><path d="M86 88v36l34 18v-36z" fill="#fff" fill-opacity=".15"/><path d="M154 88v36l-34 18v-36z" fill="#fff" fill-opacity=".25"/>
+<path d="M44 140h40M156 140h40" stroke-opacity=".5"/></g></svg></div>
+        <div class="card-info"><h3>3D Portfolio Website</h3><p>This portfolio: a scroll-driven 3D scene with particles, a live-typing laptop and animated sections.</p><div class="tags"><span>Three.js</span><span>GSAP</span><span>JavaScript</span></div></div>
+      </article>
+      <div class="card end"><a class="btn magnetic" href="https://github.com/Pranshu-kalal" target="_blank" rel="noreferrer"><span>More on GitHub</span><i>↗</i></a></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <p class="label mono" data-reveal>( 04 ) TOOLKIT</p>
+    <h2 class="h2" data-reveal>What I work with<span class="dim"> and keep learning.</span></h2>
+    <div class="tiles">
+      <div class="tile" data-reveal><span class="mono">01</span><h3>AI / ML</h3><p>Models, data workflows, recommendation and classification.</p></div>
+      <div class="tile" data-reveal><span class="mono">02</span><h3>Python</h3><p>Programming, automation, NumPy and Pandas.</p></div>
+      <div class="tile" data-reveal><span class="mono">03</span><h3>Web Development</h3><p>Responsive sites, HTML, CSS, JavaScript, 3D with Three.js.</p></div>
+      <div class="tile" data-reveal><span class="mono">04</span><h3>App Development</h3><p>Android app concepts with simple Google Sheets backends.</p></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <p class="label mono" data-reveal>( 05 ) CONTACT</p>
+    <h2 class="mega"><span class="line" data-split>LET'S BUILD</span><span class="line outline" data-split>SOMETHING.</span></h2>
+    <a class="mail magnetic" href="mailto:pranshukalal123@gmail.com" data-reveal>pranshukalal123@gmail.com <i>↗</i></a>
+    <div class="mail-row" data-reveal><button class="copy mono" id="copyMail" type="button">COPY EMAIL</button><a class="copy mono" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=pranshukalal123@gmail.com" target="_blank" rel="noreferrer">OPEN IN GMAIL ↗</a><span class="mono mail-hint">Tap the email, open Gmail, or copy it.</span></div>
+    <div class="socials" data-reveal><a href="https://github.com/Pranshu-kalal" target="_blank" rel="noreferrer">GitHub ↗</a><a href="#home">Back to top ↑</a></div>
+    <footer class="mono"><span>© 2026 PRANSHU KALAL</span><span>BUILT WITH THREE.JS + GSAP</span></footer>
+  </section>
+</main>
+
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="ui.js"></script>
+<script type="module" src="scene.js"></script>
+</body>
+</html>
